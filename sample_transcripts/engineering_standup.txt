@@ -1,0 +1,13 @@
+[00:00:02] Sarah Jenkins: Welcome everyone to today's core engineering standup.
+[00:00:15] Michael Chang: I completed the database connection pool optimization. Redis caching for sessions is also configured.
+[00:00:42] Rahul Sharma: On the frontend, the action items table now supports sorting by priority and inline status transitions.
+[00:01:05] Sarah Jenkins: Excellent progress. Rahul, please verify mobile navigation on iOS Safari before Friday.
+[00:01:25] Rahul Sharma: Sure, I will test mobile navigation on iOS Safari by Friday morning.
+[00:01:40] Priya Patel: I noticed that test coverage on the PDF export service dropped below 85 percent.
+[00:02:00] Sarah Jenkins: We decided that test coverage for all export modules must stay above 90 percent before release. Michael, can you write integration tests for PDF export by Monday?
+[00:02:24] Michael Chang: Yes, I will write the integration tests for PDF export by Monday next week.
+[00:02:45] Priya Patel: Are we keeping the 15MB file size limit for transcript uploads or increasing it to 25MB?
+[00:03:00] Sarah Jenkins: That's an open question. Let's benchmark memory consumption during parsing before making a final decision.
+[00:03:20] Rahul Sharma: One potential risk is third-party font rendering discrepancies on Linux server environments when generating PDFs.
+[00:03:40] Michael Chang: We will bundle standard Helvetica and DejaVu fonts inside our container to avoid host font dependencies.
+[00:04:00] Sarah Jenkins: Perfect. Thank you team!

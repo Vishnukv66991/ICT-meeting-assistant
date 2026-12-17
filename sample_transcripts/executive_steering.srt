@@ -1,0 +1,23 @@
+1
+00:00:04,000 --> 00:00:14,000
+David Miller: Good afternoon team. Welcome to our quarterly executive steering sync.
+
+2
+00:00:15,000 --> 00:00:28,000
+Sarah Jenkins: We are reviewing the enterprise rollout milestones and customer security compliance checklist.
+
+3
+00:00:29,000 --> 00:00:44,000
+Priya Patel: The SOC-2 Type II audit readiness assessment is 90 percent complete. All audit logging endpoints are active.
+
+4
+00:00:45,000 --> 00:01:02,000
+David Miller: Excellent. Sarah, please coordinate the external penetration testing schedule with the security firm by Tuesday next week.
+
+5
+00:01:03,000 --> 00:01:18,000
+Sarah Jenkins: I will finalize the penetration testing contract and schedule by Tuesday.
+
+6
+00:01:19,000 --> 00:01:35,000
+David Miller: We decided that multi-factor authentication will be mandatory for all workspace administrator accounts by next quarter.

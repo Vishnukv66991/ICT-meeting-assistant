@@ -1,0 +1,22 @@
+WEBVTT - Design System Review
+
+00:00:05.000 --> 00:00:15.000
+<v Sarah Jenkins>Let's review the new design system components for the meeting assistant dashboard.</v>
+
+00:00:16.000 --> 00:00:30.000
+<v Rahul Sharma>We have finalized the color palette: slate for text, indigo for primary brand accents, and emerald for approved badges.</v>
+
+00:00:31.000 --> 00:00:45.000
+<v Priya Patel>The contrast ratio looks compliant with WCAG AA guidelines. We agreed that all badges must use high-contrast text.</v>
+
+00:00:46.000 --> 00:01:02.000
+<v Sarah Jenkins>Rahul, please deliver the Figma UI component library documentation to the QA team by Thursday.</v>
+
+00:01:03.000 --> 00:01:15.000
+<v Rahul Sharma>I will prepare and send the Figma component documentation by Thursday afternoon.</v>
+
+00:01:16.000 --> 00:01:30.000
+<v Priya Patel>One potential concern is icon consistency across custom modals versus standard cards.</v>
+
+00:01:31.000 --> 00:01:45.000
+<v Sarah Jenkins>We decided to standardize exclusively on Lucide React icons across all web pages.</v>

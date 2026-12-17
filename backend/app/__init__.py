@@ -1,1 +1,1 @@
-"""FastAPI application package."""
+# backend/app/__init__.py

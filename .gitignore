@@ -1,10 +1,36 @@
+# Python
+backend_venv/
 .venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+instance/
+
+# Node / Next.js
 node_modules/
 frontend/node_modules/
 frontend/.next/
 frontend/out/
-__pycache__/
-*.py[cod]
-instance/
+frontend/build/
+*.tsbuildinfo
+
+# Environment variables
 .env
-.pytest_cache/
+.env.*
+!.env.example
+
+# Local SQLite database and runtime uploads
+*.db
+*.sqlite
+*.sqlite3
+uploads/
+backend/uploads/
+
+# Logs & OS files
+*.log
+npm-debug.log*
+yarn-debug.log*
+.DS_Store
+Thumbs.db
